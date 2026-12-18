@@ -34,6 +34,7 @@ export default defineConfig({
 			customCss: ['./src/styles/rapikas.css'],
 			components: {
 				SocialIcons: './src/components/SocialIcons.astro',
+				Footer: './src/components/Footer.astro',
 			},
 
 			description:
