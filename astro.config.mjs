@@ -32,6 +32,9 @@ export default defineConfig({
 			],
 
 			customCss: ['./src/styles/rapikas.css'],
+			components: {
+				SocialIcons: './src/components/SocialIcons.astro',
+			},
 
 			description:
 				'Pembukuan SAK EMKM untuk UMKM Indonesia. Catat kas, jualan, dan stok; ' +
