@@ -4,7 +4,7 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 
 <Default />
 <p class="kredit">
-	Dibuat oleh <a href="https://agung.my.id" target="_blank" rel="noopener">agung.my.id</a>
+	&copy; {new Date().getFullYear()} dikembangkan oleh <a href="https://agung.my.id" target="_blank" rel="noopener">agung.my.id</a>
 </p>
 
 <style>
@@ -18,7 +18,7 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 	}
 	.kredit a {
 		color: var(--sl-color-text-accent);
-		font-weight: 600;
+		font-weight: 500;
 		text-decoration: none;
 	}
 	.kredit a:hover {
