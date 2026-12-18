@@ -1,0 +1,36 @@
+---
+title: RapiKas
+description: Pembukuan SAK EMKM untuk UMKM Indonesia. Catat kas, jualan, dan stok; laporan keuangan dan PPh Final tersusun sendiri.
+template: splash
+hero:
+  tagline: Kas Rapi, Bisnis Hepi. Pembukuan SAK EMKM untuk usaha kecil Indonesia — tanpa perlu paham debit kredit.
+  actions:
+    - text: Apa itu RapiKas?
+      link: /kenalan/apa-itu-rapikas/
+      icon: right-arrow
+    - text: Buka portalnya
+      link: https://rapikas.web.id
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid stagger>
+	<Card title="Catat seperti biasa" icon="pencil">
+		Kamu mencatat jualan, belanja, dan uang masuk-keluar dengan bahasa
+		sehari-hari. Jurnal akuntansinya dibentuk sendiri di belakang layar.
+	</Card>
+	<Card title="Laporan yang diminta bank" icon="document">
+		Laporan Posisi Keuangan, Laba Rugi, dan Catatan atas Laporan Keuangan
+		menurut SAK EMKM — siap cetak dengan logo usahamu di kepalanya.
+	</Card>
+	<Card title="Pajak tidak dihitung manual" icon="approve-check">
+		PPh Final 0,5% dari peredaran bruto, termasuk pembebasan Rp500 juta bagi
+		orang pribadi yang dihitung dari akumulasi sejak Januari.
+	</Card>
+	<Card title="Banyak usaha, satu akun" icon="seti:folder">
+		Punya dua toko? Pembukuannya terpisah penuh — bukan sekadar disaring,
+		melainkan basis data sendiri-sendiri.
+	</Card>
+</CardGrid>
