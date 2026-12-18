@@ -1,36 +1,99 @@
 ---
-title: RapiKas
-description: Pembukuan SAK EMKM untuk UMKM Indonesia. Catat kas, jualan, dan stok; laporan keuangan dan PPh Final tersusun sendiri.
+title: Dokumentasi RapiKas
+description: Panduan memakai RapiKas — pembukuan SAK EMKM untuk UMKM Indonesia. Catat kas, jualan, dan stok; laporan keuangan dan PPh Final 0,5% tersusun sendiri.
 template: splash
+editUrl: false
 hero:
-  tagline: Kas Rapi, Bisnis Hepi. Pembukuan SAK EMKM untuk usaha kecil Indonesia — tanpa perlu paham debit kredit.
+  image:
+    alt: Lambang RapiKas
+    file: ../../assets/rapikas-lambang.png
+  tagline: Pembukuan SAK EMKM untuk usaha kecil Indonesia. Kamu mencatat seperti biasa; jurnal, laporan, dan pajaknya tersusun sendiri.
   actions:
-    - text: Apa itu RapiKas?
+    - text: Mulai dari sini
       link: /kenalan/apa-itu-rapikas/
       icon: right-arrow
-    - text: Buka portalnya
+    - text: Buka portal
       link: https://rapikas.web.id
       icon: external
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard, Steps } from '@astrojs/starlight/components';
 
-<CardGrid stagger>
-	<Card title="Catat seperti biasa" icon="pencil">
-		Kamu mencatat jualan, belanja, dan uang masuk-keluar dengan bahasa
-		sehari-hari. Jurnal akuntansinya dibentuk sendiri di belakang layar.
+## Apa yang dikerjakan RapiKas
+
+<CardGrid>
+	<Card title="Catat dengan bahasa sehari-hari" icon="pencil">
+		Jualan, kulakan, bayar listrik, ambil uang kas. Jurnal berpasangannya
+		dibentuk di belakang layar — kamu tidak perlu tahu mana debit mana kredit.
 	</Card>
 	<Card title="Laporan yang diminta bank" icon="document">
 		Laporan Posisi Keuangan, Laba Rugi, dan Catatan atas Laporan Keuangan
-		menurut SAK EMKM — siap cetak dengan logo usahamu di kepalanya.
+		menurut SAK EMKM. Siap cetak dengan logo usahamu di kepalanya.
 	</Card>
-	<Card title="Pajak tidak dihitung manual" icon="approve-check">
+	<Card title="Pajak terhitung sendiri" icon="approve-check">
 		PPh Final 0,5% dari peredaran bruto, termasuk pembebasan Rp500 juta bagi
 		orang pribadi yang dihitung dari akumulasi sejak Januari.
 	</Card>
-	<Card title="Banyak usaha, satu akun" icon="seti:folder">
-		Punya dua toko? Pembukuannya terpisah penuh — bukan sekadar disaring,
-		melainkan basis data sendiri-sendiri.
+	<Card title="Stok dan harga pokok" icon="seti:db">
+		Kartu stok tiap barang dengan harga pokok rata-rata bergerak, disesuaikan
+		setiap kali kamu kulakan dengan harga berbeda.
 	</Card>
+</CardGrid>
+
+## Mulai dalam lima langkah
+
+<Steps>
+
+1. **Buat akun** di [rapikas.web.id](https://rapikas.web.id) — satu akun untuk
+   semua usaha yang kamu pegang.
+
+2. **Buat usahanya.** Perhatikan pilihan bentuk badan; itu yang menentukan hak
+   atas pembebasan pajak Rp500 juta.
+
+3. **Lengkapi profil usaha** — alamat, NPWP, dan logo yang akan tercetak di
+   kepala laporan.
+
+4. **Masukkan saldo awal** kalau usahamu sudah berjalan sebelum ini. Langkah
+   ini terkunci begitu ada transaksi.
+
+5. **Catat transaksi pertama,** lalu buka Laporan dan lihat angkamu muncul.
+
+</Steps>
+
+Rinciannya ada di [Mulai dari mana](/kenalan/mulai-dari-mana/).
+
+## Cari yang mana?
+
+<CardGrid>
+	<LinkCard
+		title="Baru dengar RapiKas"
+		description="Apa yang dikerjakannya, cara kerjanya di belakang layar, dan tiga hal yang perlu diketahui sejak awal."
+		href="/kenalan/apa-itu-rapikas/"
+	/>
+	<LinkCard
+		title="Cocok untuk usaha saya?"
+		description="Termasuk daftar jujur tentang apa yang belum bisa dikerjakan RapiKas."
+		href="/kenalan/untuk-siapa/"
+	/>
+	<LinkCard
+		title="Mencatat sehari-hari"
+		description="Penjualan, pembelian, kas masuk dan keluar, pembayaran piutang, retur."
+		href="/pakai/mencatat-transaksi/"
+	/>
+	<LinkCard
+		title="Membaca laporan"
+		description="Delapan laporan, mana yang diminta bank, dan cara menelusuri angka yang terasa janggal."
+		href="/pembukuan/laporan-keuangan/"
+	/>
+	<LinkCard
+		title="Mengatur stok"
+		description="Kartu stok, harga pokok rata-rata bergerak, dan langkah saat stok tidak cocok."
+		href="/pakai/stok-barang/"
+	/>
+	<LinkCard
+		title="Menghitung pajak"
+		description="PPh Final 0,5% menurut PP 55/2022, pembebasan Rp500 juta, dan soal PPN."
+		href="/pajak/pph-final/"
+	/>
 </CardGrid>

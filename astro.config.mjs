@@ -11,6 +11,28 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'RapiKas',
+
+			// Logo menggantikan judul teks: wordmark-nya sudah memuat nama
+			// sekaligus tagline, jadi menampilkan keduanya hanya mengulang.
+			// Versi terang dipakai di mode gelap, sebab birunya terlalu pekat
+			// di atas latar navy.
+			logo: {
+				light: './src/assets/rapikas-penuh.png',
+				dark: './src/assets/rapikas-penuh-terang.png',
+				replacesTitle: true,
+			},
+
+			favicon: '/favicon.png',
+
+			head: [
+				{
+					tag: 'link',
+					attrs: { rel: 'apple-touch-icon', href: '/favicon-180.png' },
+				},
+			],
+
+			customCss: ['./src/styles/rapikas.css'],
+
 			description:
 				'Pembukuan SAK EMKM untuk UMKM Indonesia. Catat kas, jualan, dan stok; ' +
 				'laporan keuangan dan PPh Final 0,5% tersusun sendiri.',
