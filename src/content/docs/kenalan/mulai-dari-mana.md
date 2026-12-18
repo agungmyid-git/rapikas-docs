@@ -57,5 +57,5 @@ Kalau angkanya sudah muncul, sisanya tinggal kebiasaan.
 
 ## Berikutnya
 
-- [Menyiapkan usaha](/pakai/menyiapkan-usaha/) — akun kas, barang, dan kontak
-- [Mencatat transaksi](/pakai/mencatat-transaksi/) — jualan, belanja, kas
+- [Menyiapkan usaha](/siap/membuat-usaha/) — akun kas, barang, dan kontak
+- [Mencatat transaksi](/transaksi/alur-harian/) — jualan, belanja, kas

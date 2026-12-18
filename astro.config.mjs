@@ -60,27 +60,73 @@ export default defineConfig({
 						{ label: 'Apa itu RapiKas?', slug: 'kenalan/apa-itu-rapikas' },
 						{ label: 'Untuk siapa', slug: 'kenalan/untuk-siapa' },
 						{ label: 'Mulai dari mana', slug: 'kenalan/mulai-dari-mana' },
+						{ label: 'Istilah yang dipakai', slug: 'kenalan/istilah' },
 					],
 				},
 				{
-					label: 'Pakai sehari-hari',
+					label: 'Menyiapkan usaha',
 					items: [
-						{ label: 'Menyiapkan usaha', slug: 'pakai/menyiapkan-usaha' },
-						{ label: 'Mencatat transaksi', slug: 'pakai/mencatat-transaksi' },
-						{ label: 'Stok barang', slug: 'pakai/stok-barang' },
-						{ label: 'Mengundang orang', slug: 'pakai/mengundang-orang' },
+						{ label: 'Membuat usaha', slug: 'siap/membuat-usaha' },
+						{ label: 'Profil dan logo', slug: 'siap/profil-usaha' },
+						{ label: 'Bagan akun', slug: 'siap/bagan-akun' },
+						{ label: 'Tempat uang', slug: 'siap/akun-kas' },
+						{ label: 'Barang dan kontak', slug: 'siap/barang-kontak' },
+						{ label: 'Saldo awal', slug: 'siap/saldo-awal' },
+						{ label: 'Pengguna dan peran', slug: 'siap/pengguna' },
 					],
 				},
 				{
-					label: 'Pembukuan',
+					label: 'Transaksi harian',
 					items: [
-						{ label: 'Laporan keuangan', slug: 'pembukuan/laporan-keuangan' },
-						{ label: 'Tutup buku', slug: 'pembukuan/tutup-buku' },
+						{ label: 'Alur sehari-hari', slug: 'transaksi/alur-harian' },
+						{ label: 'Penjualan', slug: 'transaksi/penjualan' },
+						{ label: 'Pembelian', slug: 'transaksi/pembelian' },
+						{ label: 'Kas dan bank', slug: 'transaksi/kas' },
+						{ label: 'Pembayaran', slug: 'transaksi/pembayaran' },
+						{ label: 'Retur', slug: 'transaksi/retur' },
+						{ label: 'Lampiran bukti', slug: 'transaksi/lampiran' },
+						{ label: 'Jurnal manual', slug: 'transaksi/jurnal' },
+						{ label: 'Membatalkan', slug: 'transaksi/membatalkan' },
+					],
+				},
+				{
+					label: 'Persediaan dan aset',
+					items: [
+						{ label: 'Kartu stok', slug: 'stok/kartu-stok' },
+						{ label: 'Opname dan penyesuaian', slug: 'stok/penyesuaian' },
+						{ label: 'Aset tetap', slug: 'stok/aset-tetap' },
+					],
+				},
+				{
+					label: 'Laporan',
+					items: [
+						{ label: 'Delapan laporan', slug: 'laporan/daftar' },
+						{ label: 'Membaca laporan', slug: 'laporan/membaca' },
+						{ label: 'Menelusuri angka', slug: 'laporan/menelusuri' },
+						{ label: 'Rekonsiliasi bank', slug: 'laporan/rekonsiliasi' },
 					],
 				},
 				{
 					label: 'Pajak',
-					items: [{ label: 'PPh Final 0,5%', slug: 'pajak/pph-final' }],
+					items: [
+						{ label: 'PPh Final 0,5%', slug: 'pajak/pph-final' },
+						{ label: 'PPN dan PKP', slug: 'pajak/ppn' },
+					],
+				},
+				{
+					label: 'Tutup buku',
+					items: [
+						{ label: 'Tutup bulan', slug: 'tutup/periode' },
+						{ label: 'Tutup tahun', slug: 'tutup/tahun' },
+					],
+				},
+				{
+					label: 'Pengelolaan',
+					items: [
+						{ label: 'Log aktivitas', slug: 'kelola/log' },
+						{ label: 'Cadangan data', slug: 'kelola/cadangan' },
+						{ label: 'Kalau ada kendala', slug: 'kelola/kendala' },
+					],
 				},
 			],
 

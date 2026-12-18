@@ -1,0 +1,55 @@
+---
+title: Lampiran bukti
+description: Menempelkan foto nota, kuitansi, dan bukti transfer ke transaksi — jenis berkas, batasan, dan keamanannya.
+---
+
+Setiap transaksi sebaiknya punya buktinya. RapiKas menyimpan foto nota,
+kuitansi, atau bukti transfer menempel langsung di transaksinya.
+
+## Dokumen yang bisa dilampiri
+
+- Transaksi kas — uang masuk, uang keluar, transfer
+- Faktur penjualan
+- Faktur pembelian
+- Pembayaran
+- Jurnal manual
+
+## Menempelkan lampiran
+
+Buka transaksinya, lalu di bagian **Lampiran** pilih berkasnya dan unggah.
+Dari ponsel, kamu bisa langsung memotret notanya.
+
+| Batasan | Nilai |
+|---|---|
+| Jenis berkas | JPG, PNG, WebP, PDF |
+| Ukuran per berkas | paling besar 5 MB |
+| Jumlah per dokumen | paling banyak 10 |
+
+Foto ponsel biasanya 2–4 MB, jadi masih muat. Kalau sebuah PDF rekening koran
+terlalu besar, pecah menjadi beberapa berkas.
+
+## Yang terjadi pada lampiran
+
+**Menghapus draf ikut menghapus lampirannya.** Draf belum pernah berlaku,
+jadi buktinya pun tidak perlu disimpan.
+
+**Membatalkan dokumen tidak menghapus lampirannya.** Dokumen yang dibatalkan
+tetap tercatat dalam riwayat, dan buktinya tetap menempel — karena sering
+justru bukti itulah yang menjelaskan kenapa ia dibatalkan.
+
+**Lampiran bisa dihapus satu per satu** oleh siapa pun yang boleh mencatat
+transaksi. Pelihat tidak bisa mengunggah maupun menghapus.
+
+## Keamanannya
+
+Lampiran tidak disajikan sebagai alamat berkas biasa yang bisa ditebak atau
+dibagikan. Setiap kali dibuka, RapiKas memeriksa dulu apakah kamu memang
+berhak atas usaha pemiliknya.
+
+Lampiran setiap usaha tersimpan di direktori yang terpisah. Bukti milik usaha
+lain tidak terjangkau, bahkan oleh orang yang kebetulan memegang kedua usaha
+itu — selama yang sedang dibuka usaha yang satunya.
+
+Nama berkas di server dibangkitkan sendiri, bukan memakai nama unggahanmu.
+Nama berkas yang memuat garis miring atau karakter aneh tidak bisa
+menyelundupkan berkas ke tempat lain.
