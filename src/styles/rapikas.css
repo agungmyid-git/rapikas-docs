@@ -41,21 +41,34 @@
 	--sl-font: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Mode terang */
+/*
+ * Mode terang.
+ *
+ * Perhatikan: di mode terang Starlight, --sl-color-white dan --sl-color-black
+ * BERTUKAR makna. "White" berarti warna dengan kontras tertinggi terhadap
+ * latar — yaitu warna teks, yang di mode terang gelap. "Black" berarti latar,
+ * yang di mode terang putih. Skala gray-1 sampai gray-7 bergerak dari yang
+ * paling dekat ke teks menuju yang paling dekat ke latar.
+ *
+ * Mengisinya secara harfiah — white putih, black gelap — membuat teks putih di
+ * atas latar putih: menu samping tampak "tidak lengkap" karena sebagian
+ * itemnya tidak terlihat, padahal semuanya ada. Begitulah versi pertama berkas
+ * ini rusak, sementara mode gelap tetap baik karena di sana maknanya lurus.
+ */
 :root[data-theme='light'] {
 	--sl-color-accent-low: var(--rapi-100);
 	--sl-color-accent: var(--rapi-600);
 	--sl-color-accent-high: var(--rapi-800);
 
-	--sl-color-white: #ffffff;
-	--sl-color-gray-1: var(--tinta);
+	--sl-color-white: var(--tinta);
+	--sl-color-gray-1: #12304a;
 	--sl-color-gray-2: #40566b;
-	--sl-color-gray-3: #64748b;
+	--sl-color-gray-3: #5b6b80;
 	--sl-color-gray-4: #94a3b8;
-	--sl-color-gray-5: #e2e8f0;
-	--sl-color-gray-6: #f1f5f9;
-	--sl-color-gray-7: #f8fafc;
-	--sl-color-black: var(--tinta);
+	--sl-color-gray-5: #cbd5e1;
+	--sl-color-gray-6: #eaeff5;
+	--sl-color-gray-7: #f5f8fb;
+	--sl-color-black: #ffffff;
 
 	--sl-color-text-accent: var(--rapi-700);
 	--sl-color-bg-nav: #ffffff;
@@ -65,7 +78,7 @@
    supaya tetap terasa RapiKas dan bukan tema bawaan. */
 :root[data-theme='dark'] {
 	--sl-color-accent-low: var(--rapi-900);
-	--sl-color-accent: var(--rapi-400);
+	--sl-color-accent: var(--rapi-300);
 	--sl-color-accent-high: var(--rapi-100);
 
 	--sl-color-white: #f3f7fb;
