@@ -65,6 +65,7 @@ export default defineConfig({
 						{ label: 'Untuk siapa', slug: 'kenalan/untuk-siapa' },
 						{ label: 'Mulai dari mana', slug: 'kenalan/mulai-dari-mana' },
 						{ label: 'Istilah yang dipakai', slug: 'kenalan/istilah' },
+						{ label: 'Keamanan dan privasi data', slug: 'kenalan/privasi', badge: { text: 'Penting', variant: 'caution' } },
 					],
 				},
 				{
@@ -128,6 +129,7 @@ export default defineConfig({
 					label: 'Pengelolaan',
 					items: [
 						{ label: 'Log aktivitas', slug: 'kelola/log' },
+						{ label: 'Unduh semua data', slug: 'kelola/unduh-data' },
 						{ label: 'Cadangan data', slug: 'kelola/cadangan' },
 						{ label: 'Kalau ada kendala', slug: 'kelola/kendala' },
 					],

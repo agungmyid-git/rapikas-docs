@@ -7,6 +7,18 @@ Pembukuan setiap usaha dicadangkan **setiap hari** dan disimpan **di luar
 server** tempat RapiKas berjalan. Kalau servernya rusak, datanya tidak ikut
 hilang.
 
+## Cadangan dienkripsi
+
+Cadangan **dienkripsi (AES-256) sebelum meninggalkan server**, lalu disimpan
+90 hari. Kunci untuk membukanya tidak disimpan di server maupun di tempat
+penyimpanan cadangan — hanya pengelola yang memegangnya, terpisah. Jadi siapa
+pun yang membobol server atau tempat penyimpanan cadangan tetap tidak bisa
+membaca isinya.
+
+Cadangan ini milik pengelola untuk keperluan pemulihan. Kalau kamu ingin
+**salinan sendiri** yang bisa kamu buka dan olah, pakai
+[Unduh semua data](/kelola/unduh-data/).
+
 ## Satu cadangan per usaha
 
 Setiap usaha dicadangkan ke berkasnya sendiri, terpisah dari usaha lain.

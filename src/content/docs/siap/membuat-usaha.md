@@ -10,7 +10,11 @@ sendiri yang terpisah penuh dari usaha lain.
 
 1. Buka [rapikas.web.id](https://rapikas.web.id) dan pilih **Daftar**.
 2. Isi nama, alamat surel, dan kata sandi.
-3. Masuk dengan surel dan kata sandi itu.
+3. Baca [Ketentuan Layanan](https://rapikas.web.id/ketentuan) dan
+   [Kebijakan Privasi](https://rapikas.web.id/privasi), lalu centang
+   persetujuannya. Pendaftaran tidak bisa dilanjutkan tanpa itu. Ringkasannya
+   ada di [Keamanan dan privasi data](/kenalan/privasi/).
+4. Masuk dengan surel dan kata sandi itu.
 
 Kalau kamu diundang oleh pemilik usaha lain, kamu tetap mendaftar dengan cara
 yang sama. Usaha yang mengundangmu akan muncul di daftar usahamu begitu kamu
