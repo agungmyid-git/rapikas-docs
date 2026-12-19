@@ -19,8 +19,9 @@ Menurut UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP):
   diperoleh secara sah.
 - **RapiKas adalah prosesor**: menyimpan dan mengolah data itu hanya untuk
   menjalankan pembukuanmu, tidak untuk hal lain.
-- Untuk **data akunmu sendiri** (nama, surel, telepon, kata sandi), RapiKas
-  yang menjadi pengendali.
+- Untuk **data akunmu sendiri** (nama, surel, telepon, kata sandi, dan akun
+  Google bila kamu [menautkannya](/kelola/masuk-google/)), RapiKas yang
+  menjadi pengendali.
 
 Rinciannya ada di [Kebijakan Privasi](https://rapikas.web.id/privasi) dan
 [Ketentuan Layanan](https://rapikas.web.id/ketentuan), yang kamu setujui
