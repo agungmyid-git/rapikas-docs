@@ -1,6 +1,6 @@
 ---
 title: Salinan ke Google Drive
-description: Mengirim salinan lengkap pembukuan secara otomatis ke Google Drive milikmu sendiri, mingguan atau bulanan.
+description: Mengirim salinan lengkap pembukuan secara otomatis ke Google Drive milikmu sendiri, harian, mingguan, atau bulanan.
 ---
 
 Selain [mengunduh sendiri](/kelola/unduh-data/), kamu bisa meminta RapiKas
@@ -22,8 +22,10 @@ simpan selamanya — juga kalau suatu saat kamu berhenti memakai RapiKas.
 Isinya sama dengan [Unduh semua data](/kelola/unduh-data/): satu berkas ZIP
 berisi CSV setiap tabel, profil usaha, seluruh lampiran, dan BACA-SAYA.txt.
 
-- **Jadwal**: pilih *Setiap minggu* (bawaan) atau *Setiap bulan*. Salinan
-  terjadwal dikirim sekitar pukul **02.15 WIB**.
+- **Jadwal**: pilih *Setiap hari*, *Setiap minggu* (bawaan), atau *Setiap
+  bulan*. Salinan terjadwal dikirim sekitar pukul **02.15 WIB**. Ingat, hanya
+  12 salinan terbaru yang disimpan: jadwal harian berarti riwayatnya 12 hari,
+  mingguan sekitar 3 bulan, bulanan setahun.
 - **Kirim salinan sekarang** mengirim satu salinan saat itu juga.
 - **12 salinan terbaru** dibiarkan di folder; yang lebih tua dibuang otomatis.
   Mau menyimpan salinan tertentu lebih lama? Pindahkan berkasnya ke folder
