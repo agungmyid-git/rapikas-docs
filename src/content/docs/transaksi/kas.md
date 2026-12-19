@@ -49,7 +49,8 @@ untuk membandingkan.
 :::
 
 Tips supaya terbaca baik: foto lurus dari atas, terang, seluruh nota masuk
-bingkai, dan latar polos.
+bingkai, dan latar polos. Kotak yang sama ada di formulir lain juga — lihat
+[Isi dari foto nota](/transaksi/foto-nota/).
 
 - Foto **dibaca di browsermu sendiri**, tidak dikirim ke layanan lain. Yang
   sampai ke server hanyalah fotonya sebagai lampiran (disimpan terenkripsi)

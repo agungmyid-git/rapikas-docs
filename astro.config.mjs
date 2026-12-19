@@ -85,6 +85,7 @@ export default defineConfig({
 					label: 'Transaksi harian',
 					items: [
 						{ label: 'Alur sehari-hari', slug: 'transaksi/alur-harian' },
+						{ label: 'Isi dari foto nota', slug: 'transaksi/foto-nota', badge: 'Baru' },
 						{ label: 'Penjualan', slug: 'transaksi/penjualan' },
 						{ label: 'Pembelian', slug: 'transaksi/pembelian' },
 						{ label: 'Kas dan bank', slug: 'transaksi/kas' },

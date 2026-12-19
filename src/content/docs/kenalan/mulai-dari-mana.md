@@ -72,6 +72,14 @@ Kalau angkanya sudah muncul, sisanya tinggal kebiasaan.
   butuh panduan.
 - Mau masuk lebih cepat? Tautkan akun Google lewat **Profil saya** — lihat
   [Masuk dengan Google](/kelola/masuk-google/).
+- **Ganti usaha** di menu pojok kanan atas untuk berpindah ke pembukuan usaha
+  lain yang kamu pegang, atau menambah usaha baru. Tiap usaha bukunya
+  terpisah — lihat [Menambah usaha berikutnya](/siap/membuat-usaha/#menambah-usaha-berikutnya).
+- **Kolom uang memakai titik ribuan**: ketik `1500000` dan tampil
+  `1.500.000`. Desimal memakai koma — `1.500.000,50`.
+- Di atas formulir pencatatan ada kotak **Isi dari foto nota** — potret
+  buktinya dan formulirnya terisi sendiri. Lihat
+  [Isi dari foto nota](/transaksi/foto-nota/).
 
 ## Berikutnya
 

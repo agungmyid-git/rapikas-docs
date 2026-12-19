@@ -18,7 +18,16 @@ kuitansi, atau bukti transfer menempel langsung di transaksinya.
 
 ## Menempelkan lampiran
 
-Buka transaksinya, lalu di bagian **Lampiran** pilih berkasnya dan unggah.
+Ada dua cara:
+
+- **Saat mengisi formulir** — lewat kotak [Isi dari foto nota](/transaksi/foto-nota/)
+  di atas formulir. Fotonya dibaca untuk mengisi formulir, lalu ikut tersimpan
+  saat kamu menyimpan. Pada penyesuaian stok, fotonya menempel di jurnal
+  penyesuaian yang terbentuk.
+- **Sesudahnya** — buka dokumennya, lalu di bagian bukti (*Bukti dan dokumen*,
+  *Bukti jurnal*, *Bukti retur*, atau *Bukti perolehan*) pilih berkasnya dan
+  unggah. Cara ini juga untuk menambah bukti kedua dan seterusnya.
+
 Dari ponsel, kamu bisa langsung memotret notanya.
 
 | Batasan | Nilai |

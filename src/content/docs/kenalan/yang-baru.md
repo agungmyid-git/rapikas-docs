@@ -28,29 +28,21 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 
 ### Mencatat lebih cepat
 
-- **[Isi dari foto nota](/transaksi/kas/#isi-dari-foto-nota)** — foto struk
-  atau kuitansi di formulir uang keluar/masuk; jumlah, tanggal, no. bukti, dan
-  nama toko terisi otomatis, fotonya ikut jadi lampiran. Dibaca di browser,
-  tanpa AI.
-- **Foto nota di [pembelian](/transaksi/pembelian/#isi-dari-foto-nota) dan
-  [penjualan](/transaksi/penjualan/#isi-dari-foto-nota)** — baris barang (nama,
-  jumlah, harga) dari nota ikut terisi; barang yang namanya cocok langsung
-  terpilih.
-- **[Foto nota di jurnal umum](/transaksi/jurnal/#isi-dari-foto-nota)** —
-  tanggal, nomor, keterangan, dan total (debit = kredit) terisi; akunnya tetap
-  kamu pilih. Bukti jurnal kini tampil di halaman jurnal.
-- **[Foto bukti di pembayaran](/transaksi/pembayaran/#isi-dari-foto-bukti)** —
-  bukti transfer atau kuitansi mengisi tanggal, jumlah, dan referensi; jumlahnya
-  langsung dibagikan ke faktur terlama.
-- **[Foto nota di retur](/transaksi/retur/#isi-dari-foto-nota-retur)** —
-  jumlah barang yang kembali terisi dari nota retur; retur kini juga bisa
-  dilampiri bukti.
-- **[Foto nota di aset tetap](/stok/aset-tetap/#isi-dari-foto-nota)** —
-  tanggal, harga perolehan, nama, dan keterangan terisi; aset kini punya bukti
-  perolehan.
-- **[Foto lembar opname](/stok/penyesuaian/#isi-dari-foto-lembar-opname)** —
-  jumlah fisik barang terbaca dari lembar hitung; fotonya jadi bukti jurnal
-  penyesuaian.
+- **[Isi dari foto nota](/transaksi/foto-nota/)** — potret nota, kuitansi,
+  bukti transfer, atau lembar opname, dan formulirnya terisi sendiri. Ada di
+  uang masuk/keluar, [pembelian](/transaksi/pembelian/#isi-dari-foto-nota),
+  [penjualan](/transaksi/penjualan/#isi-dari-foto-nota),
+  [pembayaran](/transaksi/pembayaran/#isi-dari-foto-bukti),
+  [jurnal](/transaksi/jurnal/#isi-dari-foto-nota),
+  [retur](/transaksi/retur/#isi-dari-foto-nota-retur),
+  [aset tetap](/stok/aset-tetap/#isi-dari-foto-nota), dan
+  [penyesuaian stok](/stok/penyesuaian/#isi-dari-foto-lembar-opname).
+  Baris barang, jumlah, tanggal, dan nomor terisi; fotonya ikut jadi lampiran.
+  Dibaca di browser, tanpa AI.
+- **Bukti di lebih banyak tempat** — jurnal, retur, dan aset tetap kini bisa
+  dilampiri bukti dan menampilkannya. Lihat [Lampiran bukti](/transaksi/lampiran/).
+- **Titik ribuan di kolom uang** — `1500000` tampil `1.500.000` saat diketik,
+  supaya nol yang kurang atau lebih langsung kelihatan.
 - **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 

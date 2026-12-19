@@ -48,11 +48,13 @@ ada.
 ramai, banyak pemilik mencatat rekapan per beberapa jam, bukan per transaksi —
 itu sah selama totalnya sama dengan uang di laci.
 
-**Saat kulakan datang** — Catat di **Pembelian**, tempel foto notanya. Stok
-langsung bertambah.
+**Saat kulakan datang** — Buka **Pembelian** dan potret notanya di kotak
+[Isi dari foto nota](/transaksi/foto-nota/): tanggal, pemasok, dan baris
+barangnya terisi, fotonya ikut tersimpan. Periksa, lalu posting. Stok langsung
+bertambah.
 
-**Saat ada pengeluaran** — **Uang keluar**, pilih akun bebannya, tempel foto
-kuitansinya.
+**Saat ada pengeluaran** — **Uang keluar**, potret kuitansinya supaya jumlah
+dan tanggalnya terisi, lalu pilih akun bebannya.
 
 **Sore** — Hitung laci, cocokkan dengan saldo kas di dasbor. Selisih kecil yang
 ketahuan hari ini jauh lebih mudah dilacak daripada selisih sebulan.
