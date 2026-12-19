@@ -56,7 +56,9 @@ Beberapa aturan berlaku di semua formulir:
 
 Pembacaan foto **tidak memakai AI**. Ia mengenali huruf, lalu mencari pola
 umum: baris TOTAL, tanggal, nomor nota, dan baris barang berisi jumlah dan
-harga. Akibatnya:
+harga. Nomor dikenali bila diawali kata seperti *No.*, *Nota*, *Faktur*,
+*Invoice*, *Struk*, *Trx*, atau *Ref* — misalnya `No. Ref: TRX-55821`.
+Akibatnya:
 
 - **Angka bisa salah baca** — misalnya 0 terbaca 6, atau titik ribuan hilang.
   Itu sebabnya hasilnya ditandai kuning.
