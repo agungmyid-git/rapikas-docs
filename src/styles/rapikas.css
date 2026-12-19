@@ -158,3 +158,32 @@
 	color: var(--sl-color-gray-2);
 	max-width: 48ch;
 }
+
+/* Tombol dukungan (Saweria) — di hero beranda dan bagian "Dukung RapiKas". */
+.hero .actions a[href^='https://saweria.co'],
+.tombol-dukung {
+	background: #db2777;
+	border-color: #db2777;
+	color: #fff;
+}
+.hero .actions a[href^='https://saweria.co']:hover,
+.tombol-dukung:hover {
+	background: #be185d;
+	border-color: #be185d;
+	color: #fff;
+}
+.tombol-dukung {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.7rem 1.3rem;
+	border: 1px solid #db2777;
+	border-radius: 999px;
+	font-weight: 600;
+	text-decoration: none;
+}
+.sl-markdown-content a.tombol-dukung,
+.sl-markdown-content a.tombol-dukung:hover {
+	color: #fff;
+	text-decoration: none;
+}
