@@ -33,7 +33,8 @@ seluruh portal.
 ## Kalau perlu dipulihkan
 
 Pemulihan dilakukan oleh **pengelola portal**, bukan dari dalam aplikasi.
-Hubungi pengelola dengan menyebut:
+Kirim surel ke [rapikas@agung.my.id](mailto:rapikas@agung.my.id) dari alamat
+surel pemilik usaha, dengan menyebut:
 
 - **Nama usaha** yang perlu dipulihkan
 - **Tanggal** keadaan yang diinginkan — misalnya "seperti sebelum 14 Desember"

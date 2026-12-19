@@ -109,7 +109,8 @@ Tidak ada tombol untuk menghapus usaha beserta datanya dari dalam portal. Itu
 disengaja — catatan keuangan sebaiknya tidak bisa lenyap karena satu klik.
 
 Kalau datanya memang harus dibuang, misalnya atas permintaan pemiliknya,
-hubungi pengelola portal. Penghapusan hanya bisa dijalankan dari baris perintah
+kirim surel ke [rapikas@agung.my.id](mailto:rapikas@agung.my.id) dari alamat
+surel pemilik usaha. Penghapusan hanya bisa dijalankan dari baris perintah
 server, dengan pengaman berlapis:
 
 - Harus menyebut kode usahanya **dan** mengetik namanya dengan benar

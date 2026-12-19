@@ -83,7 +83,7 @@ Kebocoran paling sering terjadi bukan di server, tetapi di sisi pengguna:
   CSV untuk Excel atau Google Sheets beserta seluruh lampiran. Simpan
   salinannya sendiri — misalnya di Google Drive-mu — dan olah sesukamu.
 - **Tutup pembukuan** kapan saja dari *Pengaturan › Profil Usaha*.
-- **Minta penghapusan permanen** kepada pengelola. Ingat, aturan pajak
+- **Minta penghapusan permanen** lewat [kontak privasi](#kontak-privasi). Ingat, aturan pajak
   mewajibkan pembukuan disimpan 10 tahun — unduh dulu sebelum meminta
   dihapus.
 
@@ -97,5 +97,12 @@ terdampak, karena sebagai pengendali data, kewajiban itu ada padamu.
 
 Kalau kamu **menduga** ada yang tidak beres — misalnya ada perubahan di Jejak
 Aktivitas yang tidak dikenali — ganti kata sandi, cabut akses yang
-mencurigakan, lalu hubungi pengelola melalui
-[agung.my.id](https://agung.my.id).
+mencurigakan, lalu kirim surel ke
+[rapikas@agung.my.id](mailto:rapikas@agung.my.id).
+
+## Kontak privasi
+
+Pertanyaan soal data, permintaan penghapusan, atau laporan dugaan kebocoran:
+**[rapikas@agung.my.id](mailto:rapikas@agung.my.id)**. Permintaan penghapusan
+harus dikirim dari alamat surel pemilik usaha yang terdaftar, supaya tidak ada
+orang lain yang bisa meminta datamu dihapus.
