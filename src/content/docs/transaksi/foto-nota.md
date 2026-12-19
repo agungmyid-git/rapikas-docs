@@ -22,6 +22,7 @@ Kalau ingin membandingkan, buka **Lihat teks yang terbaca** di bawah kotaknya.
 | Formulir | Yang terisi dari foto |
 |---|---|
 | [Uang masuk / keluar](/transaksi/kas/#isi-dari-foto-nota) | Jumlah, tanggal, no. bukti, keterangan, pihak terkait, dan "untuk apa" terakhir untuk kontak itu |
+| [Transfer kas](/transaksi/kas/#isi-dari-foto-bukti) | Jumlah, tanggal, no. bukti, keterangan — asal dan tujuannya tetap kamu pilih |
 | [Pembelian](/transaksi/pembelian/#isi-dari-foto-nota) | Tanggal, no. nota, pemasok, keterangan, dan **baris barang** (nama, jumlah, harga) |
 | [Penjualan](/transaksi/penjualan/#isi-dari-foto-nota) | Tanggal, no. pesanan, pelanggan, dan baris barang |
 | [Pembayaran](/transaksi/pembayaran/#isi-dari-foto-bukti) | Tanggal, jumlah, referensi, pelanggan/pemasok — jumlahnya langsung dibagikan ke faktur terlama |

@@ -90,6 +90,14 @@ tarik tunai dari ATM, isi saldo dompet digital.
 Transfer **bukan pendapatan dan bukan beban** — saldo satu tempat uang
 berkurang, yang lain bertambah, totalnya tetap.
 
+### Isi dari foto bukti
+
+Di formulir transfer ada kotak **Isi dari foto bukti**. Potret slip setoran,
+bukti transfer, atau struk tarik tunai: **jumlah**, **tanggal**, dan **no.
+bukti** (misalnya "No. Ref") terisi, dan keterangannya diisi "Pindah dana,
+bukti …". **Dari** dan **ke** tetap kamu pilih — nama di kepala struk biasanya
+nama bank, bukan tempat uangmu. Fotonya tersimpan sebagai lampiran transfer.
+
 Mencatatnya sebagai uang keluar di satu sisi dan uang masuk di sisi lain adalah
 kekeliruan yang mahal: omzetmu tampak membengkak, dan PPh Finalmu ikut
 membengkak bersamanya.

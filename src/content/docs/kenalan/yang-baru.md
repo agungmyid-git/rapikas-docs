@@ -30,7 +30,7 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 
 - **[Isi dari foto nota](/transaksi/foto-nota/)** — potret nota, kuitansi,
   bukti transfer, atau lembar opname, dan formulirnya terisi sendiri. Ada di
-  uang masuk/keluar, [pembelian](/transaksi/pembelian/#isi-dari-foto-nota),
+  uang masuk/keluar, [transfer kas](/transaksi/kas/#isi-dari-foto-bukti), [pembelian](/transaksi/pembelian/#isi-dari-foto-nota),
   [penjualan](/transaksi/penjualan/#isi-dari-foto-nota),
   [pembayaran](/transaksi/pembayaran/#isi-dari-foto-bukti),
   [jurnal](/transaksi/jurnal/#isi-dari-foto-nota),
