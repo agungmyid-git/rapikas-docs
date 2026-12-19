@@ -90,6 +90,9 @@ Kebocoran paling sering terjadi bukan di server, tetapi di sisi pengguna:
 - **Salinan otomatis ke Google Drive-mu** lewat
   [Salinan ke Google Drive](/kelola/salinan-drive/), mingguan atau bulanan.
   RapiKas hanya mendapat izin atas berkas yang dibuatnya sendiri.
+- **Pasang sendiri.** Mau data sama sekali tidak keluar dari mesinmu?
+  RapiKas perangkat lunak bebas — [pasang sendiri](/pasang/sendiri/) di
+  laptop atau servermu, atau minta [dipasangkan](/pasang/jasa/).
 - **Tutup pembukuan** kapan saja dari *Pengaturan › Profil Usaha*.
 - **Minta penghapusan permanen** lewat [kontak privasi](#kontak-privasi). Ingat, aturan pajak
   mewajibkan pembukuan disimpan 10 tahun — unduh dulu sebelum meminta

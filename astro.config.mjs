@@ -126,6 +126,14 @@ export default defineConfig({
 					],
 				},
 				{
+					label: 'Pasang sendiri',
+					items: [
+						{ label: 'Pasang sendiri', slug: 'pasang/sendiri' },
+						{ label: 'Dipasangkan', slug: 'pasang/jasa' },
+						{ label: 'Lisensi dan dukungan', slug: 'pasang/lisensi' },
+					],
+				},
+				{
 					label: 'Pengelolaan',
 					items: [
 						{ label: 'Log aktivitas', slug: 'kelola/log' },
