@@ -36,6 +36,9 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
   [penjualan](/transaksi/penjualan/#isi-dari-foto-nota)** — baris barang (nama,
   jumlah, harga) dari nota ikut terisi; barang yang namanya cocok langsung
   terpilih.
+- **[Foto nota di jurnal umum](/transaksi/jurnal/#isi-dari-foto-nota)** —
+  tanggal, nomor, keterangan, dan total (debit = kredit) terisi; akunnya tetap
+  kamu pilih. Bukti jurnal kini tampil di halaman jurnal.
 - **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 

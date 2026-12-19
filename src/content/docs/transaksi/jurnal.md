@@ -43,6 +43,23 @@ Contoh — gaji Desember Rp4.000.000 sudah menjadi hak pegawai tapi baru dibayar
 Saat dibayar 5 Januari, catat uang keluar ke akun Utang Gaji. Bebannya tetap
 jatuh di Desember, bulan pegawainya bekerja.
 
+### Isi dari foto nota
+
+Kalau jurnalnya punya bukti kertas — nota, kuitansi, atau memo — potret di
+kotak **Isi dari foto nota** di atas formulir:
+
+- **Tanggal**, **referensi** (nomor nota), dan **keterangan** ("Sesuai nota …")
+  terisi.
+- **Totalnya** masuk ke debit baris pertama dan kredit baris kedua, sehingga
+  jurnal langsung seimbang. Ini hanya terjadi bila belum ada angka di
+  baris-baris jurnal.
+- **Akunnya tetap kamu pilih sendiri.** Foto tidak tahu akun mana yang tepat —
+  itu keputusan akuntansi.
+
+Fotonya ikut tersimpan dan tampil di halaman jurnal sebagai **Bukti jurnal**.
+Bukti lain bisa ditambahkan dari halaman itu juga. Seperti di formulir lain,
+periksa yang ditandai **kuning** sebelum menyimpan.
+
 ## Aturan yang tidak bisa dilanggar
 
 | Aturan | Sebabnya |
