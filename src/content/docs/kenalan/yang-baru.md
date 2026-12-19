@@ -26,6 +26,15 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 - **[Salinan ke Google Drive](/kelola/salinan-drive/)** — salinan otomatis ke
   Drive milikmu sendiri, setiap hari, minggu, atau bulan.
 
+### Mencatat lebih cepat
+
+- **[Isi dari foto nota](/transaksi/kas/#isi-dari-foto-nota)** — foto struk
+  atau kuitansi di formulir uang keluar/masuk; jumlah, tanggal, no. bukti, dan
+  nama toko terisi otomatis, fotonya ikut jadi lampiran. Dibaca di browser,
+  tanpa AI.
+- **Ingat pemasok** — pilih kontak, dan "untuk apa" otomatis diusulkan dari
+  transaksi terakhir dengan kontak itu.
+
 ### Masuk lebih mudah
 
 - **[Masuk dengan Google](/kelola/masuk-google/)** — tautkan akun Google

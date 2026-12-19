@@ -58,6 +58,8 @@ atau lebih ketat dari UU PDP. Persetujuan atas hal ini bagian dari pendaftaran.
   satunya tetap tidak bisa membaca cadangan.
 - **Hak akses menurut peran** — lihat [Pengguna dan peran](/siap/pengguna/) —
   dan setiap perubahan tercatat di [Jejak Aktivitas](/kelola/log/).
+- **Foto nota dibaca di browsermu.** Fitur [isi dari foto nota](/transaksi/kas/#isi-dari-foto-nota)
+  tidak memakai AI dan tidak mengirim foto ke layanan pihak ketiga.
 - **Percobaan masuk berulang dibatasi**, untuk menahan penebakan kata sandi.
 - **Kata sandi disimpan sebagai hash.** Pengelola pun tidak bisa melihatnya.
 

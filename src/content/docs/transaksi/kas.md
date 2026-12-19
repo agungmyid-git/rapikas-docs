@@ -26,6 +26,40 @@ Satu transaksi boleh memuat beberapa baris. Belanja ke toko bangunan yang
 mencakup cat (perlengkapan) dan ongkos tukang (beban pemeliharaan) dicatat
 sebagai satu uang keluar dengan dua baris.
 
+### Isi dari foto nota
+
+Di formulir uang keluar dan uang masuk ada kotak **Isi dari foto nota**.
+
+1. Tekan **Pilih / ambil foto**. Di HP kamu bisa langsung memotret struk,
+   nota, atau kuitansinya.
+2. RapiKas membaca fotonya dan mengisi **jumlah**, **tanggal**, **no. bukti**,
+   dan **keterangan** (nama toko). Isian yang terisi otomatis ditandai
+   **kuning**.
+3. Kalau nama toko di nota cocok dengan salah satu [kontak](/siap/barang-kontak/),
+   **pihak terkait** ikut terpilih, dan **"untuk apa"** diisi dengan akun yang
+   terakhir kamu pakai untuk kontak itu.
+4. **Periksa yang kuning**, lengkapi yang kosong, lalu **Simpan**. Fotonya ikut
+   tersimpan sebagai [lampiran](/transaksi/lampiran/) transaksi.
+
+:::caution[Selalu periksa sebelum menyimpan]
+Pembacaan foto tidak memakai AI dan bisa keliru — terutama untuk nota tulisan
+tangan, foto buram atau miring, dan struk yang pudar. Angka yang salah berarti
+laporan dan pajak ikut salah. Bila perlu, buka **Lihat teks yang terbaca**
+untuk membandingkan.
+:::
+
+Tips supaya terbaca baik: foto lurus dari atas, terang, seluruh nota masuk
+bingkai, dan latar polos.
+
+- Foto **dibaca di browsermu sendiri**, tidak dikirim ke layanan lain. Yang
+  sampai ke server hanyalah fotonya sebagai lampiran (disimpan terenkripsi)
+  saat kamu menekan Simpan.
+- Pertama kali dipakai, browser mengunduh mesin pembaca sekitar 5 MB dari
+  RapiKas. Sesudahnya tersimpan di browser dan jauh lebih cepat.
+- Foto otomatis diperkecil sebelum diunggah, jadi foto HP yang besar tetap
+  diterima.
+- PDF bisa dilampirkan, tetapi isinya tidak dibaca otomatis.
+
 ## Uang masuk
 
 Untuk uang yang masuk **bukan dari penjualan**:
