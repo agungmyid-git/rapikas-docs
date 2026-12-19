@@ -14,6 +14,7 @@ kuitansi, atau bukti transfer menempel langsung di transaksinya.
 - Pembayaran
 - Jurnal manual
 - Retur penjualan dan retur pembelian
+- Aset tetap (bukti perolehan)
 
 ## Menempelkan lampiran
 

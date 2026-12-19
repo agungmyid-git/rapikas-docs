@@ -36,6 +36,21 @@ tempat uang atau akun utang yang dipakai untuk membelinya.
 Saat disimpan, perolehannya langsung dijurnalkan: akun aset bertambah, dan
 tempat uang atau utang yang kamu pilih ikut bergerak.
 
+### Isi dari foto nota
+
+Di atas formulir ada kotak **Isi dari foto nota**. Potret nota atau faktur
+pembelian asetnya:
+
+- **Tanggal perolehan** dan **harga perolehan** (total nota) terisi.
+- **Nama aset** diisi dari nama barang di nota — hanya bila notanya berisi satu
+  barang. Kalau lebih, isi sendiri.
+- **Keterangan** diisi nama toko dan nomor notanya.
+- Akun-akunnya tetap kamu pilih.
+
+Kalau ada ongkos kirim atau pasang di nota terpisah, tambahkan sendiri ke harga
+perolehan. Fotonya tersimpan sebagai **Bukti perolehan** di halaman aset,
+dan bukti lain (misalnya BPKB atau kuitansi pasang) bisa ditambahkan dari sana.
+
 :::note[Aset yang sudah dimiliki sebelum memakai RapiKas]
 Masukkan lewat [Saldo awal](/siap/saldo-awal/), bukan didaftarkan sebagai
 pembelian baru. Kalau tidak, aset itu akan tercatat seolah baru dibayar hari
