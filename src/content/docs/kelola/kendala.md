@@ -87,7 +87,25 @@ paling sering ditemui.
 : Aksesmu dicabut, atau pembukuannya ditutup pemiliknya.
 
 **Lupa kata sandi**
-: Hubungi pemilik atau admin usahamu, atau pengelola portal.
+: Hubungi pemilik atau admin usahamu, atau pengelola portal. Kalau akun
+  Google-mu sudah [tertaut](/kelola/masuk-google/), kamu tetap bisa masuk
+  dengan Google sambil menunggu.
+
+**"Akun Google ini belum ditautkan"**
+: Masuk dulu dengan surel dan kata sandi, lalu tautkan akun Google dari
+  **Profil saya**. Akun Google tidak dicocokkan lewat alamat surel.
+
+**"Akun Google itu sudah ditautkan ke akun RapiKas lain"**
+: Satu akun Google hanya untuk satu akun RapiKas. Putuskan dulu dari akun
+  yang lain, atau pilih akun Google berbeda.
+
+**Tombol "Masuk dengan Google" tidak ada**
+: Pengelola portal belum mengaktifkannya. Masuk dengan surel dan kata sandi.
+
+**Salinan ke Drive gagal terkirim**
+: Buka **Pengaturan › Salinan ke Drive** dan baca pesan galatnya. Kalau
+  izinnya dicabut atau kedaluwarsa, tekan **Putuskan**, lalu hubungkan ulang
+  dan pastikan kotak izin Google Drive dicentang.
 
 ## Kalau tetap buntu
 

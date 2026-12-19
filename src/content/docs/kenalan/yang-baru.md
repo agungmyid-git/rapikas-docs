@@ -1,0 +1,48 @@
+---
+title: Yang baru
+description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal yang perlu kamu ketahui.
+---
+
+## Desember 2026
+
+### Data pelanggan lebih terlindungi
+
+- **Cadangan harian terenkripsi.** Cadangan di luar server dikunci; kunci
+  pembukanya tidak disimpan di server mana pun. Lihat
+  [Cadangan data](/kelola/cadangan/).
+- **Nomor rekening dan NPWP terenkripsi** di basis data — milik usahamu,
+  pelanggan, maupun pemasok.
+- **Lampiran terenkripsi.** Foto nota dan bukti transfer tersimpan dalam
+  keadaan terkunci. Lihat [Lampiran](/transaksi/lampiran/).
+- **Kebijakan Privasi dan Ketentuan Layanan** kini tersedia dan disetujui saat
+  mendaftar. Ringkasannya di [Keamanan dan privasi data](/kenalan/privasi/).
+- **Kontak privasi:** rapikas@agung.my.id untuk pertanyaan, permintaan hapus
+  data, atau laporan dugaan kebocoran.
+
+### Datamu, di tanganmu
+
+- **[Unduh semua data](/kelola/unduh-data/)** — satu ZIP berisi seluruh
+  pembukuan (CSV) dan lampiran. Hanya pemilik usaha.
+- **[Salinan ke Google Drive](/kelola/salinan-drive/)** — salinan otomatis ke
+  Drive milikmu sendiri, setiap hari, minggu, atau bulan.
+
+### Masuk lebih mudah
+
+- **[Masuk dengan Google](/kelola/masuk-google/)** — tautkan akun Google
+  dari Profil, lalu masuk dengan satu klik. Bisa diputus atau diganti kapan
+  saja.
+
+### Tampilan
+
+- **Menu kiri bisa diciutkan** lewat tombol ☰ supaya layar lebih lega; ikon
+  tetap terlihat.
+- Tautan **Dokumentasi** di kiri bawah aplikasi dan di halaman masuk.
+
+### Terbuka untuk semua
+
+- RapiKas kini **perangkat lunak bebas** (AGPL-3.0). Siapa pun boleh
+  [memasangnya sendiri](/pasang/sendiri/), atau
+  [minta dipasangkan](/pasang/jasa/). Rinciannya di
+  [Lisensi dan dukungan](/pasang/lisensi/).
+- Kalau RapiKas membantu usahamu, kamu bisa
+  [memberi dukungan lewat Saweria](https://saweria.co/agungmyid).

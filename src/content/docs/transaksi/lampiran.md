@@ -50,6 +50,11 @@ Lampiran setiap usaha tersimpan di direktori yang terpisah. Bukti milik usaha
 lain tidak terjangkau, bahkan oleh orang yang kebetulan memegang kedua usaha
 itu — selama yang sedang dibuka usaha yang satunya.
 
+Isi setiap lampiran **disimpan terenkripsi** di server. Orang yang memperoleh
+salinan berkasnya — misalnya dari cadangan atau dari akses ke server — hanya
+melihat deretan acak, bukan foto notamu. RapiKas membukanya kembali saat kamu
+melihat atau [mengunduh semua data](/kelola/unduh-data/).
+
 Nama berkas di server dibangkitkan sendiri, bukan memakai nama unggahanmu.
 Nama berkas yang memuat garis miring atau karakter aneh tidak bisa
 menyelundupkan berkas ke tempat lain.

@@ -51,7 +51,9 @@ langsung muncul di daftar usahanya.
 
 Kalau **belum punya**, isi juga nama dan kata sandi awalnya. Akunnya dibuat
 saat itu juga; beri tahu dia kata sandinya, dan minta dia menggantinya lewat
-**Profil saya** setelah masuk pertama kali.
+**Profil saya** setelah masuk pertama kali. Di halaman yang sama dia bisa
+[menautkan akun Google](/kelola/masuk-google/) supaya bisa masuk dengan satu
+klik.
 
 ## Peran melekat pada usaha, bukan pada orang
 

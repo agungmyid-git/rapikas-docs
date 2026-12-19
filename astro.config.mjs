@@ -66,6 +66,7 @@ export default defineConfig({
 						{ label: 'Mulai dari mana', slug: 'kenalan/mulai-dari-mana' },
 						{ label: 'Istilah yang dipakai', slug: 'kenalan/istilah' },
 						{ label: 'Keamanan dan privasi data', slug: 'kenalan/privasi', badge: { text: 'Penting', variant: 'caution' } },
+						{ label: 'Yang baru', slug: 'kenalan/yang-baru', badge: { text: 'Des 2026', variant: 'tip' } },
 					],
 				},
 				{

@@ -12,6 +12,11 @@ Buka [rapikas.web.id](https://rapikas.web.id) dan daftar dengan alamat surel.
 Satu akun ini berlaku untuk semua usaha yang kamu pegang — kalau nanti kamu
 mengelola dua toko, kamu tidak perlu dua kata sandi.
 
+Saat mendaftar kamu diminta menyetujui [Kebijakan Privasi](https://rapikas.web.id/privasi)
+dan [Ketentuan Layanan](https://rapikas.web.id/ketentuan). Baca dulu
+[Keamanan dan privasi data](/kenalan/privasi/) — ringkasannya dalam bahasa
+sehari-hari.
+
 ## 2. Buat usahanya
 
 Isi nama usaha, jenisnya (dagang, jasa, manufaktur, atau campuran), dan bentuk
@@ -54,6 +59,17 @@ pengeluaran kas. Lalu buka **Laporan › Laba Rugi** dan lihat angkamu muncul di
 sana.
 
 Kalau angkanya sudah muncul, sisanya tinggal kebiasaan.
+
+## Mengenal layarnya
+
+- **Menu di kiri** bisa diciutkan supaya layar lebih lega: tekan tombol
+  **☰** di kiri atas. Yang tersisa hanya ikon; arahkan tetikus ke ikon untuk
+  melihat namanya. Tekan lagi untuk membukanya. Pilihanmu diingat di perangkat
+  itu.
+- Di kiri bawah ada tautan **Dokumentasi** — halaman ini — kapan pun kamu
+  butuh panduan.
+- Mau masuk lebih cepat? Tautkan akun Google lewat **Profil saya** — lihat
+  [Masuk dengan Google](/kelola/masuk-google/).
 
 ## Berikutnya
 

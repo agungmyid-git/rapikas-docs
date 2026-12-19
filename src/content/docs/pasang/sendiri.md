@@ -112,7 +112,11 @@ folder `cadangan/` di samping `compose.yaml`, dan disimpan 30 hari.
   dan lampiran). Simpan di tempat yang aman.
 - Kamu juga bisa memakai [Unduh semua data](/kelola/unduh-data/) dan
   [Salinan ke Google Drive](/kelola/salinan-drive/). Yang kedua butuh
-  kredensial Google milikmu sendiri.
+  kredensial Google milikmu sendiri (`GOOGLE_DRIVE_CLIENT_ID` dan
+  `GOOGLE_DRIVE_CLIENT_SECRET`); kredensial yang sama sekaligus menyalakan
+  [Masuk dengan Google](/kelola/masuk-google/). Daftarkan dua redirect URI:
+  `https://<domainmu>/pengaturan/salinan-drive/kembali` dan
+  `https://<domainmu>/masuk/google/kembali`.
 
 ## Memperbarui
 
