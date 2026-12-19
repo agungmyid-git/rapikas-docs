@@ -28,6 +28,33 @@ Tempel foto nota aslinya sebagai [lampiran](/transaksi/lampiran/). Kalau
 suatu hari ada yang mempertanyakan angkanya, buktinya menempel di tempat yang
 sama.
 
+### Isi dari foto nota
+
+Di atas formulir pembelian ada kotak **Isi dari foto nota**, cara kerjanya
+sama dengan [di formulir kas](/transaksi/kas/#isi-dari-foto-nota):
+
+1. Tekan **Pilih / ambil foto** lalu potret nota atau faktur pemasok.
+2. RapiKas mengisi **tanggal**, **no. nota pemasok**, **keterangan**, dan
+   **baris barangnya** — nama, jumlah, dan harga per satuan. Bila jumlahnya
+   tidak terbaca, total baris dipakai sebagai harga dengan jumlah 1.
+3. Nama di nota yang cocok dengan [barang](/siap/barang-kontak/) di daftarmu
+   langsung terpilih. Kalau nama toko cocok dengan salah satu kontak,
+   **pemasok** ikut terpilih, dan baris yang bukan barang dagangan diberi akun
+   yang terakhir kamu pakai untuk pemasok itu.
+4. Baris dan isian yang terisi otomatis ditandai **kuning**. Periksa satu per
+   satu, terutama jumlah dan harganya, lalu **Posting**. Fotonya ikut
+   tersimpan sebagai lampiran.
+
+Kalau formulir sudah ada isinya, baris dari foto **ditambahkan** di bawah,
+bukan menimpa. Memilih foto lain mengganti baris dari foto sebelumnya yang
+belum kamu ubah.
+
+:::caution[Selalu periksa sebelum memposting]
+Pembacaan tanpa AI paling andal untuk nota cetak yang rapi. Nota tulisan
+tangan, foto miring, atau faktur dengan tabel rumit sering terbaca sebagian
+saja — lengkapi atau betulkan barisnya sendiri.
+:::
+
 ## Ongkos angkut dan diskon masuk ke harga pokok
 
 Ongkos angkut **menambah** harga perolehan barang; diskon pemasok
