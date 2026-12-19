@@ -1,6 +1,6 @@
 ---
 title: Isi dari foto nota
-description: Memotret nota, kuitansi, bukti transfer, lembar opname, atau daftar barang supaya formulir terisi sendiri — di formulir mana saja, apa yang terisi, dan batasannya.
+description: Memotret nota, kuitansi, bukti transfer, lembar opname, daftar barang, atau label harga supaya formulir terisi sendiri — di formulir mana saja, apa yang terisi, dan batasannya.
 ---
 
 Hampir setiap formulir pencatatan di RapiKas punya kotak **Isi dari foto
@@ -31,6 +31,7 @@ Kalau ingin membandingkan, buka **Lihat teks yang terbaca** di bawah kotaknya.
 | [Aset tetap](/stok/aset-tetap/#isi-dari-foto-nota) | Tanggal dan harga perolehan, nama aset (bila notanya berisi satu barang), keterangan |
 | [Penyesuaian stok](/stok/penyesuaian/#isi-dari-foto-lembar-opname) | Jumlah fisik barang yang sedang dibuka, tanggal hitung, keterangan |
 | [Saldo awal](/siap/saldo-awal/#isi-stok-awal-dari-foto) | Jumlah dan nilai modal stok awal tiap barang yang dikenali |
+| [Barang](/siap/barang-kontak/#isi-dari-foto-label) | Nama, harga jual, barcode, dan satuan dari label harga atau kemasan |
 
 Beberapa aturan berlaku di semua formulir:
 

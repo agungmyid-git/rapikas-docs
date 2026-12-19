@@ -25,6 +25,19 @@ Untuk apa pun yang kamu beli lalu jual kembali dan punya stok.
 **Harga pokok tidak diisi di sini.** RapiKas menghitungnya sendiri dari harga
 kulakanmu, memakai rata-rata bergerak. Lihat [Kartu stok](/stok/kartu-stok/).
 
+#### Isi dari foto label
+
+Di atas formulir barang ada kotak **Isi dari foto label**. Potret label harga
+di rak, kemasan, atau daftar harga:
+
+- **Nama**, **harga jual**, **barcode** (8 atau 12–13 digit), dan **satuan**
+  (misalnya `/ sachet`, `per kg`) terisi. Nama toko di kepala label dilewati.
+- Yang sudah terisi tidak ditimpa — harga jual hanya diisi bila masih nol.
+- **Kode** tetap kamu isi sendiri.
+- Fotonya tersimpan di halaman barang, di bagian **Foto dan dokumen barang**.
+  Bagian ini juga bisa dipakai untuk foto produk, sertifikat halal, atau
+  lembar spesifikasi. Menghapus barang ikut menghapus fotonya.
+
 ### Jasa
 
 Untuk apa pun yang kamu jual tanpa stok — servis, potong rambut, konsultasi,

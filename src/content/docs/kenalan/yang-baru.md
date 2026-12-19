@@ -36,8 +36,9 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
   [jurnal](/transaksi/jurnal/#isi-dari-foto-nota),
   [retur](/transaksi/retur/#isi-dari-foto-nota-retur),
   [aset tetap](/stok/aset-tetap/#isi-dari-foto-nota),
-  [penyesuaian stok](/stok/penyesuaian/#isi-dari-foto-lembar-opname), dan
-  [saldo awal](/siap/saldo-awal/#isi-stok-awal-dari-foto).
+  [penyesuaian stok](/stok/penyesuaian/#isi-dari-foto-lembar-opname),
+  [saldo awal](/siap/saldo-awal/#isi-stok-awal-dari-foto), dan
+  [barang](/siap/barang-kontak/#isi-dari-foto-label) (dari label harga).
   Baris barang, jumlah, tanggal, dan nomor terisi; fotonya ikut jadi lampiran.
   Dibaca di browser, tanpa AI.
 - **Bukti di lebih banyak tempat** — jurnal, retur, dan aset tetap kini bisa
