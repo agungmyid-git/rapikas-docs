@@ -1,6 +1,6 @@
 ---
 title: Isi dari foto nota
-description: Memotret nota, kuitansi, bukti transfer, atau lembar opname supaya formulir terisi sendiri — di formulir mana saja, apa yang terisi, dan batasannya.
+description: Memotret nota, kuitansi, bukti transfer, lembar opname, atau daftar barang supaya formulir terisi sendiri — di formulir mana saja, apa yang terisi, dan batasannya.
 ---
 
 Hampir setiap formulir pencatatan di RapiKas punya kotak **Isi dari foto

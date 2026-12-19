@@ -75,6 +75,11 @@ RapiKas menyiapkan tiga hal dalam beberapa detik:
 
 Kamu lalu dibawa ke dasbor usaha itu.
 
+Kalau usahanya sudah berjalan sebelum memakai RapiKas, isi
+[Saldo awal](/siap/saldo-awal/) **sebelum mencatat transaksi pertama** — uang
+di laci dan rekening, piutang, utang, dan barang di rak. Daftar barang di rak
+bisa difoto supaya jumlah dan nilainya terisi sendiri.
+
 ## Menambah usaha berikutnya
 
 Menu pojok kanan atas › **Ganti usaha** › **Tambah usaha baru**.
