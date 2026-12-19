@@ -35,6 +35,23 @@ dengan catatan, lalu menjurnalkan selisihnya sendiri.
 Nilai selisihnya dihitung dengan harga rata-rata saat itu. Hasilnya muncul
 sebagai pesan: "Stok disesuaikan. Selisih Rp… (kurang) sudah dijurnalkan."
 
+### Isi dari foto lembar opname
+
+Di kotak penyesuaian ada **Isi dari foto lembar opname**. Potret lembar hitung
+fisikmu — boleh berisi banyak barang sekaligus:
+
+- **Jumlah fisik** diambil dari baris yang memuat nama (atau kode) barang yang
+  sedang dibuka, misalnya `JERUK MEDAN 118 KG` → 118.
+- **Tanggal hitung** dan **keterangan** ("Hasil stok opname, lembar …") ikut
+  terisi.
+- Fotonya menempel di **jurnal penyesuaian** yang terbentuk, sebagai bukti.
+  Kalau ternyata tidak ada selisih, tidak ada jurnal — fotonya tidak disimpan.
+
+Lembar yang sama bisa dipakai berulang untuk barang lain: buka barang
+berikutnya, pilih foto yang sama, dan jumlahnya diambil dari barisnya sendiri.
+Periksa angka yang ditandai **kuning** sebelum menyimpan, terutama untuk tulisan
+tangan.
+
 ## Kenapa lewat penyesuaian, bukan diubah langsung
 
 Mengubah angka stok langsung akan membuat persediaan berkurang tanpa sebab yang

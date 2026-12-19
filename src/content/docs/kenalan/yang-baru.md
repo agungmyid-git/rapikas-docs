@@ -48,6 +48,9 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 - **[Foto nota di aset tetap](/stok/aset-tetap/#isi-dari-foto-nota)** —
   tanggal, harga perolehan, nama, dan keterangan terisi; aset kini punya bukti
   perolehan.
+- **[Foto lembar opname](/stok/penyesuaian/#isi-dari-foto-lembar-opname)** —
+  jumlah fisik barang terbaca dari lembar hitung; fotonya jadi bukti jurnal
+  penyesuaian.
 - **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 
