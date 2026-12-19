@@ -13,6 +13,7 @@ kuitansi, atau bukti transfer menempel langsung di transaksinya.
 - Faktur pembelian
 - Pembayaran
 - Jurnal manual
+- Retur penjualan dan retur pembelian
 
 ## Menempelkan lampiran
 

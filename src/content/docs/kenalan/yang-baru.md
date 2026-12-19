@@ -42,6 +42,9 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 - **[Foto bukti di pembayaran](/transaksi/pembayaran/#isi-dari-foto-bukti)** —
   bukti transfer atau kuitansi mengisi tanggal, jumlah, dan referensi; jumlahnya
   langsung dibagikan ke faktur terlama.
+- **[Foto nota di retur](/transaksi/retur/#isi-dari-foto-nota-retur)** —
+  jumlah barang yang kembali terisi dari nota retur; retur kini juga bisa
+  dilampiri bukti.
 - **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 

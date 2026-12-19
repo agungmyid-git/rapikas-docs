@@ -59,6 +59,22 @@ menempel di harga stok yang tersisa.
 **Barang yang sudah terjual tidak bisa diretur ke pemasok.** Barangnya sudah
 tidak ada di tanganmu.
 
+## Isi dari foto nota retur
+
+Di atas formulir retur ada kotak **Isi dari foto nota**. Potret nota retur atau
+surat jalan pengembaliannya:
+
+- **Tanggal** terisi, dan **alasan** diisi "Sesuai nota retur …" bila nomornya
+  terbaca (ubah bila perlu).
+- Untuk barang yang namanya cocok dengan baris di dokumen asal, kolom
+  **Dikembalikan** terisi jumlahnya — tidak pernah melebihi sisa yang masih bisa
+  diretur, dan tidak menimpa angka yang sudah kamu isi.
+- Fotonya tersimpan sebagai **Bukti retur** di halaman retur. Bukti lain bisa
+  ditambahkan dari halaman itu juga.
+
+Periksa yang ditandai **kuning** sebelum menyimpan — nomor dan jumlah di foto
+bisa salah terbaca.
+
 ## Batasannya
 
 - **Tidak bisa meretur lebih banyak daripada yang terjual** atau dibeli
