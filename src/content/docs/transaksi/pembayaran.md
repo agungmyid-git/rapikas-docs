@@ -32,6 +32,21 @@ Untuk pelunasan yang mencakup **beberapa faktur sekaligus**:
 Pelanggan yang membayar borongan untuk tiga kali pengiriman cukup dicatat
 sebagai satu pembayaran yang melunasi ketiga fakturnya.
 
+### Isi dari foto bukti
+
+Di atas formulir ada kotak **Isi dari foto nota**. Potret bukti transfer,
+kuitansi, atau slip setorannya:
+
+- **Tanggal**, **jumlah**, dan **referensi** terisi.
+- Kalau nama pelanggan/pemasok tertulis di bukti dan sudah ada di
+  [kontak](/siap/barang-kontak/), ia ikut terpilih dan keterangannya diisi.
+- Jumlahnya langsung **dibagikan ke faktur terlama** — sama dengan tombol
+  *Isikan otomatis dari yang terlama* — kecuali kamu sudah mengisi alokasinya
+  sendiri.
+
+Periksa yang ditandai **kuning**, terutama faktur mana yang dilunasi, lalu
+simpan. Fotonya tersimpan sebagai bukti di halaman pembayaran.
+
 ## Cara bayar
 
 | Cara | Untuk |

@@ -39,6 +39,9 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 - **[Foto nota di jurnal umum](/transaksi/jurnal/#isi-dari-foto-nota)** —
   tanggal, nomor, keterangan, dan total (debit = kredit) terisi; akunnya tetap
   kamu pilih. Bukti jurnal kini tampil di halaman jurnal.
+- **[Foto bukti di pembayaran](/transaksi/pembayaran/#isi-dari-foto-bukti)** —
+  bukti transfer atau kuitansi mengisi tanggal, jumlah, dan referensi; jumlahnya
+  langsung dibagikan ke faktur terlama.
 - **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 
