@@ -130,6 +130,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Log aktivitas', slug: 'kelola/log' },
 						{ label: 'Unduh semua data', slug: 'kelola/unduh-data' },
+						{ label: 'Salinan ke Google Drive', slug: 'kelola/salinan-drive' },
 						{ label: 'Cadangan data', slug: 'kelola/cadangan' },
 						{ label: 'Kalau ada kendala', slug: 'kelola/kendala' },
 					],

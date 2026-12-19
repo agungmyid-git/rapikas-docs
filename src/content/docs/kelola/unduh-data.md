@@ -51,4 +51,7 @@ grup percakapan**.
   disimpan 10 tahun.
 - Saat menyerahkan data ke akuntan atau konsultan pajak.
 
+Supaya tidak perlu mengunduh manual, nyalakan
+[Salinan ke Google Drive](/kelola/salinan-drive/).
+
 Lihat juga [Keamanan dan privasi data](/kenalan/privasi/).

@@ -35,6 +35,7 @@ saat mendaftar.
 | Lampiran (foto nota, faktur, rekening koran) | Folder lampiran usahamu | **Terenkripsi** |
 | Cadangan harian | Google Drive pengelola | **Terenkripsi** (AES-256); disimpan 90 hari |
 | Salinan yang kamu unduh | Perangkatmu | **Tidak terenkripsi** — tanggung jawabmu |
+| [Salinan ke Google Drive](/kelola/salinan-drive/) (pilihan) | Google Drive **milikmu** | **Tidak terenkripsi** — dijaga akun Google-mu |
 
 Karena servernya di luar Indonesia, datamu ditransfer ke luar negeri — ke
 wilayah yang tunduk pada GDPR, aturan pelindungan data Uni Eropa yang setara
@@ -85,7 +86,10 @@ Kebocoran paling sering terjadi bukan di server, tetapi di sisi pengguna:
 
 - **Ambil semuanya kapan saja** lewat [Unduh semua data](/kelola/unduh-data/):
   CSV untuk Excel atau Google Sheets beserta seluruh lampiran. Simpan
-  salinannya sendiri — misalnya di Google Drive-mu — dan olah sesukamu.
+  salinannya sendiri dan olah sesukamu.
+- **Salinan otomatis ke Google Drive-mu** lewat
+  [Salinan ke Google Drive](/kelola/salinan-drive/), mingguan atau bulanan.
+  RapiKas hanya mendapat izin atas berkas yang dibuatnya sendiri.
 - **Tutup pembukuan** kapan saja dari *Pengaturan › Profil Usaha*.
 - **Minta penghapusan permanen** lewat [kontak privasi](#kontak-privasi). Ingat, aturan pajak
   mewajibkan pembukuan disimpan 10 tahun — unduh dulu sebelum meminta
