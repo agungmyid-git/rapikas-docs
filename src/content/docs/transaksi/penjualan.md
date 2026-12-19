@@ -16,6 +16,22 @@ Buka **Sehari-hari › Penjualan › Faktur baru**.
 6. **Diskon faktur** dan **ongkos kirim ditagihkan** bila ada
 7. **Simpan sebagai draf**, atau langsung **Posting**
 
+### Isi dari foto nota
+
+Kalau penjualannya sudah tertulis di kertas — nota tulisan, pesanan dari
+pelanggan, atau struk kasir — potret saja di kotak **Isi dari foto nota** di
+atas formulir. Cara kerjanya sama dengan
+[di formulir pembelian](/transaksi/pembelian/#isi-dari-foto-nota):
+
+- **Tanggal**, **no. pesanan**, dan **baris barangnya** (nama, jumlah, harga)
+  terisi. Barang yang namanya cocok dengan daftarmu langsung terpilih.
+- **Pelanggan** ikut terpilih bila namanya tertulis di nota dan sudah ada di
+  [kontak](/siap/barang-kontak/). Baris bebas lalu diberi akun pendapatan yang
+  terakhir dipakai untuk pelanggan itu.
+- Semua yang terisi otomatis ditandai **kuning**. Periksa dulu — terutama
+  harganya, karena harga di nota bisa berbeda dengan harga jual di daftar
+  barang — lalu simpan. Fotonya ikut menjadi lampiran faktur.
+
 ## Tunai atau kredit
 
 **Tunai** — pilih tempat uang yang menerima uangnya. Saat diposting, saldo

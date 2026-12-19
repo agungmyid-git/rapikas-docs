@@ -32,10 +32,11 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
   atau kuitansi di formulir uang keluar/masuk; jumlah, tanggal, no. bukti, dan
   nama toko terisi otomatis, fotonya ikut jadi lampiran. Dibaca di browser,
   tanpa AI.
-- **[Foto nota di pembelian](/transaksi/pembelian/#isi-dari-foto-nota)** —
-  baris barang (nama, jumlah, harga) dari nota pemasok ikut terisi; barang yang
-  namanya cocok langsung terpilih.
-- **Ingat pemasok** — pilih kontak, dan "untuk apa" (atau akun baris
+- **Foto nota di [pembelian](/transaksi/pembelian/#isi-dari-foto-nota) dan
+  [penjualan](/transaksi/penjualan/#isi-dari-foto-nota)** — baris barang (nama,
+  jumlah, harga) dari nota ikut terisi; barang yang namanya cocok langsung
+  terpilih.
+- **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 
 ### Masuk lebih mudah
