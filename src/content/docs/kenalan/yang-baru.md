@@ -34,6 +34,12 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 
 ### Tampilan
 
+- **Halaman muka baru** di [rapikas.web.id](https://rapikas.web.id): cara kerja,
+  fitur, keamanan data, pilihan memakai RapiKas, dan tanya-jawab. Tombol
+  **Masuk** dan **Daftar** ada di kanan atas. Kalau sudah masuk, kamu langsung
+  dibawa ke daftar usahamu.
+- **Logo, tulisan RapiKas, dan slogan "Kas Rapi, Bisnis Hepi"** kini tampil di
+  menu atas halaman muka dan di menu samping aplikasi.
 - **Menu kiri bisa diciutkan** lewat tombol ☰ supaya layar lebih lega; ikon
   tetap terlihat.
 - Tautan **Dokumentasi** di kiri bawah aplikasi dan di halaman masuk.

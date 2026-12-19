@@ -8,7 +8,9 @@ harian memakan beberapa menit saja.
 
 ## 1. Buat akun
 
-Buka [rapikas.web.id](https://rapikas.web.id) dan daftar dengan alamat surel.
+Buka [rapikas.web.id](https://rapikas.web.id), tekan **Daftar gratis** di kanan
+atas (di HP: **Daftar**), lalu daftar dengan alamat surel. Sudah punya akun?
+Tekan **Masuk**.
 Satu akun ini berlaku untuk semua usaha yang kamu pegang — kalau nanti kamu
 mengelola dua toko, kamu tidak perlu dua kata sandi.
 

@@ -8,7 +8,8 @@ sendiri yang terpisah penuh dari usaha lain.
 
 ## Mendaftar
 
-1. Buka [rapikas.web.id](https://rapikas.web.id) dan pilih **Daftar**.
+1. Buka [rapikas.web.id](https://rapikas.web.id) dan tekan **Daftar gratis** di
+   kanan atas halaman muka (di HP: **Daftar**).
 2. Isi nama, alamat surel, dan kata sandi.
 3. Baca [Ketentuan Layanan](https://rapikas.web.id/ketentuan) dan
    [Kebijakan Privasi](https://rapikas.web.id/privasi), lalu centang
