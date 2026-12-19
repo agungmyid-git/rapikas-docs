@@ -32,6 +32,7 @@ saat mendaftar.
 |---|---|---|
 | Pembukuan dan lampiran | Server di **Prancis (Uni Eropa)** | Satu basis data dan satu folder lampiran per usaha, terpisah dari usaha lain |
 | Nomor rekening dan NPWP | Di dalam basis data yang sama | **Terenkripsi** |
+| Lampiran (foto nota, faktur, rekening koran) | Folder lampiran usahamu | **Terenkripsi** |
 | Cadangan harian | Google Drive pengelola | **Terenkripsi** (AES-256); disimpan 90 hari |
 | Salinan yang kamu unduh | Perangkatmu | **Tidak terenkripsi** — tanggung jawabmu |
 
@@ -45,6 +46,9 @@ atau lebih ketat dari UU PDP. Persetujuan atas hal ini bagian dari pendaftaran.
 - **Basis data tidak terbuka ke internet**, hanya bisa dicapai aplikasi itu
   sendiri.
 - **Setiap usaha terpisah.** Pengguna satu usaha tidak bisa melihat usaha lain.
+- **Lampiran dienkripsi.** Foto nota, faktur, dan rekening koran tersimpan
+  sebagai berkas terenkripsi; hanya terbuka saat kamu melihatnya lewat
+  RapiKas atau [mengunduh semua data](/kelola/unduh-data/).
 - **Nomor rekening dan NPWP dienkripsi** di dalam basis data. Salinan basis
   data yang bocor tidak memperlihatkannya.
 - **Cadangan dienkripsi sebelum meninggalkan server**, dan kunci pembukanya

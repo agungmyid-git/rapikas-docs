@@ -29,7 +29,8 @@ rapikas-<usaha>-<tanggal>/
 
 - CSV memakai **pemisah titik koma** dan UTF-8, sehingga langsung terbuka rapi
   di Excel berbahasa Indonesia maupun Google Sheets.
-- Nomor rekening dan NPWP sudah **dibuka dari enkripsinya** — terbaca biasa.
+- Nomor rekening, NPWP, dan lampiran sudah **dibuka dari enkripsinya** —
+  terbaca dan terbuka biasa.
 - Kolom `id` dan `..._id` menghubungkan antartabel. Contoh:
   `jurnal_baris.jurnal_id` menunjuk `jurnal.id`, `jurnal_baris.akun_id`
   menunjuk `akun.id`.
