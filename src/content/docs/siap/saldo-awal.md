@@ -34,6 +34,24 @@ koran, atau hari saat kamu menghitung stok.
 Selisih antara yang kamu punya dan yang kamu utang otomatis menjadi **Modal
 Pemilik**. Kamu tidak perlu menghitungnya.
 
+### Isi stok awal dari foto
+
+Kalau sudah punya daftar barang di rak — catatan stok opname atau daftar
+kulakan — potret di kotak **Isi stok awal dari foto** di atas formulir:
+
+- Untuk tiap barang yang namanya (atau kodenya) cocok dengan daftarmu,
+  **jumlah** terisi. Kalau barisnya juga memuat harga, **nilai modal** ikut
+  terisi: `JERUK MEDAN 118 KG 12.000 1.416.000` → 118 kg, Rp1.416.000.
+- Barang tanpa harga di foto hanya terisi jumlahnya — isi nilai modalnya
+  sendiri. Barang yang sudah kamu isi tidak ditimpa.
+- Daftar beberapa halaman? Pilih foto berikutnya; baris yang masih kosong
+  ikut terisi.
+- Fotonya menempel di **jurnal saldo awal** sebagai bukti.
+
+Saldo akun (kas, piutang, utang) tetap diketik sendiri. Periksa yang
+ditandai **kuning** sebelum menyimpan. Lihat juga
+[Isi dari foto nota](/transaksi/foto-nota/).
+
 ## Aturan yang dijaga RapiKas
 
 **Neracanya selalu seimbang.** Apa pun yang kamu masukkan, selisihnya ditampung

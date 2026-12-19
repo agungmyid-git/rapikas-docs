@@ -29,6 +29,7 @@ Kalau ingin membandingkan, buka **Lihat teks yang terbaca** di bawah kotaknya.
 | [Retur](/transaksi/retur/#isi-dari-foto-nota-retur) | Tanggal, alasan, dan jumlah barang yang kembali (tidak melebihi sisa yang bisa diretur) |
 | [Aset tetap](/stok/aset-tetap/#isi-dari-foto-nota) | Tanggal dan harga perolehan, nama aset (bila notanya berisi satu barang), keterangan |
 | [Penyesuaian stok](/stok/penyesuaian/#isi-dari-foto-lembar-opname) | Jumlah fisik barang yang sedang dibuka, tanggal hitung, keterangan |
+| [Saldo awal](/siap/saldo-awal/#isi-stok-awal-dari-foto) | Jumlah dan nilai modal stok awal tiap barang yang dikenali |
 
 Beberapa aturan berlaku di semua formulir:
 

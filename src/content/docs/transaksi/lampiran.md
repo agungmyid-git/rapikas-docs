@@ -22,8 +22,8 @@ Ada dua cara:
 
 - **Saat mengisi formulir** — lewat kotak [Isi dari foto nota](/transaksi/foto-nota/)
   di atas formulir. Fotonya dibaca untuk mengisi formulir, lalu ikut tersimpan
-  saat kamu menyimpan. Pada penyesuaian stok, fotonya menempel di jurnal
-  penyesuaian yang terbentuk.
+  saat kamu menyimpan. Pada penyesuaian stok dan saldo awal, fotonya menempel
+  di jurnal yang terbentuk.
 - **Sesudahnya** — buka dokumennya, lalu di bagian bukti (*Bukti dan dokumen*,
   *Bukti jurnal*, *Bukti retur*, atau *Bukti perolehan*) pilih berkasnya dan
   unggah. Cara ini juga untuk menambah bukti kedua dan seterusnya.
