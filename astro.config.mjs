@@ -107,6 +107,7 @@ export default defineConfig({
 				{
 					label: 'Laporan',
 					items: [
+						{ label: 'Dasbor', slug: 'laporan/dasbor', badge: 'Baru' },
 						{ label: 'Delapan laporan', slug: 'laporan/daftar' },
 						{ label: 'Membaca laporan', slug: 'laporan/membaca' },
 						{ label: 'Menelusuri angka', slug: 'laporan/menelusuri' },

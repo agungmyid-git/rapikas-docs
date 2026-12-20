@@ -48,6 +48,12 @@ description: Perubahan terbaru di RapiKas — fitur baru, keamanan data, dan hal
 - **Ingat pemasok & pelanggan** — pilih kontak, dan "untuk apa" (atau akun baris
   pembelian) otomatis diusulkan dari transaksi terakhir dengan kontak itu.
 
+### Grafik di dasbor
+
+- **[Dasbor](/laporan/dasbor/)** kini punya dua grafik: penjualan dan beban
+  6 bulan terakhir, serta saldo uang 30 hari terakhir. Sorot untuk melihat
+  angkanya; ada juga tampilan tabel.
+
 ### Masuk lebih mudah
 
 - **[Masuk dengan Google](/kelola/masuk-google/)** — tautkan akun Google

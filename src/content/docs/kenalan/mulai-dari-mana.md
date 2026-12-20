@@ -64,6 +64,8 @@ Kalau angkanya sudah muncul, sisanya tinggal kebiasaan.
 
 ## Mengenal layarnya
 
+- **Dasbor** — halaman pertama — merangkum uang yang ada, penjualan, laba,
+  dan piutang, lengkap dengan grafik. Lihat [Dasbor](/laporan/dasbor/).
 - **Menu di kiri** bisa diciutkan supaya layar lebih lega: tekan tombol
   **☰** di kiri atas. Yang tersisa hanya ikon; arahkan tetikus ke ikon untuk
   melihat namanya. Tekan lagi untuk membukanya. Pilihanmu diingat di perangkat
